@@ -1,0 +1,17 @@
+{
+  "name": "greeting-app",
+  "version": "1.0.0",
+  "description": "Modern greeting web application with festive animations",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "@playwright/test": "^1.49.0"
+  }
+}
